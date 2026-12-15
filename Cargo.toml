@@ -1,5 +1,5 @@
 [package]
-name = "esp32-id"
+name = "esp32-detect"
 version = "0.1.0"
 edition = "2024"
 
